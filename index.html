@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>同学搭子 · 登录</title><link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-intro">
+      <a class="brand brand-light" href="index.html"><span class="brand-mark">同</span><span>同学搭子</span></a>
+      <div class="intro-copy"><span class="eyebrow">STUDY TOGETHER</span><h1>一个人学得认真，<br>一群人学得更远。</h1><p>分享好资料，找到学习搭子，让每一次求助都有回应。</p></div>
+      <div class="intro-note"><span class="note-icon">✦</span><span>今天也为自己的进步<br>留一点时间。</span></div>
+    </section>
+    <section class="auth-card">
+      <div class="auth-heading"><span class="eyebrow">WELCOME BACK</span><h2>欢迎回来</h2><p>登录后继续你的学习计划</p></div>
+      <form id="loginForm" class="form-stack">
+        <label>用户名<input id="username" autocomplete="username" placeholder="输入用户名" required></label>
+        <label>密码<input id="password" type="password" autocomplete="current-password" placeholder="输入密码" required></label>
+        <p id="loginError" class="form-error" aria-live="polite"></p>
+        <button class="button button-primary button-wide" type="submit">登录平台 <span>→</span></button>
+      </form>
+      <p class="auth-switch">还没有账号？ <button id="toggleSignup" class="text-button">创建一个</button></p>
+      <div class="demo-hint"><strong>演示模式</strong><span>首次使用可直接注册；账号和内容保存在这台共享服务上。</span></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

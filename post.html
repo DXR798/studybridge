@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>帖子 · 交流论坛 · 同学搭子</title>
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="forum.css">
+</head>
+<body data-page="community">
+<div id="appHeader"></div>
+<main class="page-wrap post-page">
+  <a class="back-link" href="community.html"><span>←</span> 返回交流论坛</a>
+  <div id="postDetail"><div class="empty-state">正在加载帖子…</div></div>
+  <section class="comment-section" id="commentSection" hidden>
+    <div class="section-heading"><h2>评论 <span id="commentCount" class="muted"></span></h2></div>
+    <form id="commentForm" class="comment-form">
+      <textarea id="commentInput" rows="3" maxlength="800" placeholder="写下你的想法，或者问一个具体的问题…" required></textarea>
+      <div class="comment-form-foot">
+        <span class="small muted" id="commentHint">友善交流，就事论事。</span>
+        <button class="button button-primary" type="submit">发表评论</button>
+      </div>
+    </form>
+    <div id="commentList" class="comment-list"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

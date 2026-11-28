@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>交流论坛 · 同学搭子</title>
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="forum.css">
+</head>
+<body data-page="community">
+<div id="appHeader"></div>
+<main class="page-wrap">
+  <section class="page-title-row">
+    <div>
+      <span class="eyebrow">CAMPUS FORUM</span>
+      <h1>交流论坛</h1>
+      <p>分享学习方法，也聊聊今天的生活。每一次回应，都是有人听见了你。</p>
+    </div>
+    <button class="button button-primary" id="newPostButton" type="button">＋ 发布新帖</button>
+  </section>
+
+  <section class="forum-toolbar">
+    <div class="forum-tabs" id="forumTabs">
+      <button class="forum-tab active" type="button" data-category="全部">全部</button>
+      <button class="forum-tab" type="button" data-category="学习经验">学习经验</button>
+      <button class="forum-tab" type="button" data-category="日常交流">日常交流</button>
+    </div>
+    <label class="search-box forum-search"><span>⌕</span><input id="postSearch" placeholder="搜索标题、正文或作者"></label>
+  </section>
+
+  <div class="content-grid">
+    <section>
+      <div class="section-heading"><h2>最新讨论</h2><span id="postCount" class="muted">加载中…</span></div>
+      <div id="postList" class="post-list"></div>
+    </section>
+    <aside class="side-card">
+      <span class="side-icon">✎</span>
+      <h3>说点真实的</h3>
+      <p>不用写成范文。今天卡在哪一步、哪个方法真的有效、哪次崩溃又怎么缓过来，都值得被写下来。</p>
+      <ul class="plain-list">
+        <li>✦ 分享方法时，写清楚适用场景</li>
+        <li>✦ 提问时，说说你已经试过什么</li>
+        <li>✦ 评论里多一点具体，少一点评判</li>
+      </ul>
+      <div class="forum-stats">
+        <div><strong id="statPosts">0</strong><span>篇帖子</span></div>
+        <div><strong id="statComments">0</strong><span>条评论</span></div>
+      </div>
+      <button class="button button-outline button-wide" id="newPostButtonSide" type="button" style="margin-top:18px">写下第一篇 →</button>
+    </aside>
+  </div>
+</main>
+
+<dialog id="postDialog" class="modal">
+  <form id="postForm" method="dialog">
+    <button class="modal-close" type="button" data-close>×</button>
+    <span class="eyebrow">START A DISCUSSION</span>
+    <h2>发布新帖</h2>
+    <label>版块
+      <select id="postCategory"><option>学习经验</option><option>日常交流</option></select>
+    </label>
+    <label>标题<input id="postTitle" required maxlength="80" placeholder="例如：错题本这样整理，复习效率高了一倍"></label>
+    <label>正文<textarea id="postContent" rows="7" required maxlength="5000" placeholder="慢慢写，把过程和感受写清楚就好。"></textarea></label>
+    <p class="form-error" id="postError" aria-live="polite"></p>
+    <button class="button button-primary button-wide" type="submit">发布帖子</button>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
