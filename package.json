@@ -4,7 +4,7 @@
   "private": true,
   "description": "同学搭子 · 学习互助平台演示版",
   "scripts": {
-    "dev": "node server.mjs --host 0.0.0.0"
+    "dev": "node server.mjs --host 0.0.0.0",
     "start": "node server.mjs"
   }
 }
